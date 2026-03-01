@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/react_greeting/static/js/main.86a2a3c0.js",
+    "index.html": "/react_greeting/index.html",
+    "main.86a2a3c0.js.map": "/react_greeting/static/js/main.86a2a3c0.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.86a2a3c0.js"
+  ]
+}
